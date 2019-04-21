@@ -3,6 +3,7 @@ While attempting to start using Traefik, after running "docker-compose up" Docke
 The only solution I can find online is restarting Docker?
 
 First I tried restarting the service with PowerShell:
+
 `PS >Get-Service *docker* | Restart-Service -Force`
 
 This however breaks Docker...
