@@ -6,8 +6,8 @@ It seems that the DNS name registry-1.docker.io resolves to a different IP on th
 
 I was able to fix this easily by changing the DNS used by the Docker Daemon.
 
-##Through the GUI
+## Through the GUI
 Right click the Docker icon, open Settings. Under Network, set a static DNS to something else then 1.1.1.1
 
-##Through a Daemon config file
+## Through a Daemon config file
 There is a DNS entry in the Docker Daemon config file. More info: https://docs.docker.com/engine/reference/commandline/dockerd/#daemon-configuration-file
